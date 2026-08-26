@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+body {
+    background-color: #121214;
+    color: aliceblue;
+}
+
+.menu {
+    position: fixed;
+    top: 0;
+    background-color: #121214;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    padding: 1.5rem;
+    z-index: 100%;
+}
+
+.lista {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+    justify-content: center;
+    color: aliceblue;
+}
+
+.lista-menu a {
+    text-decoration: none;
+    color: aliceblue;
+    position: relative;
+    font-weight: 500;
+}
+
+.lista-menu a:hover {
+    color: #a87bfa;
+}
+
+.caixa-foto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    margin-top: 200px;
+    margin-bottom: 200px;
+    padding: 2rem;
+}
+
+
+.foto {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(79, 70, 229, 0.5)
+}
+
+.textos-perfil h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.textos-perfil p {
+    color: rgb(167, 122, 250);
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+.texto-sobre {
+    margin-bottom: 200px;
+}
+
+.texto-sobre h2 {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 15px;
+
+}
+
+.texto-sobre p {
+    padding: 2rem;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 15px;
+    background-color: rgb(36, 36, 36);
+    box-shadow: rgba(146, 107, 219, 0.493) 0px 20px 30px -10px;
+}
+
+.caixa-habilidade h2 {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 15px;
+
+}
+
+.icones {
+    padding: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    background-color: rgb(36, 36, 36);
+    box-shadow: rgba(146, 107, 219, 0.493) 0px 20px 30px -10px;
+}
+
+.icones p {
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.icone img {
+    width: 50px;
+    height: 50px;
+}
+
+.icone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.grupo-icones {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.icone h3 {
+    font-size: 1rem;
+    font-weight: 500;
+    color: aliceblue;
+}
+
+.caixa-projetos {
+    margin-top: 200px;
+    margin-bottom: 100px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 5px;
+}
+
+.caixa-projetos h2 {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.projetos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.card-projeto {
+    background-color: rgb(36, 36, 36);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 10px 20px -5px;
+}
+
+.card-projeto:hover {
+    transform: scale(1.05);
+    box-shadow: rgba(167, 122, 250, 0.4) 0px 15px 30px -5px;
+}
+
+.caixa-projetos img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-projeto h3 {
+    padding: 20px 20px 10px 20px;
+    font-size: 1.5rem;
+    color: aliceblue;
+}
+
+.card-projeto p {
+    padding: 0px 20px 30px 20px;
+    color: #b3b3b3;
+    line-height: 1.5;
+}
+
+.redes-sociais {
+    text-align: center;
+    padding: 3rem 2rem;
+    margin: 100px auto;
+    max-width: 600px;
+    background-color: rgb(36, 36, 36);
+    border-radius: 15px;
+    box-shadow: rgba(146, 107, 219, 0.493) 0px 20px 30px -10px;
+}
+
+.redes-sociais h3 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.caixa-redes {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.link-contato {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.link-contato img {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s ease;
+}
+
+.link-contato span {
+    font-size: 1rem;
+    font-weight: 500;
+    color: aliceblue;
+    transition: color 0.3s ease;
+}
+
+.link-contato:hover img {
+    transform: scale(1.2);
+}
+
+.link-contato:hover span {
+    color: #a87bfa;
+}
+
+.rodape {
+    background-color: #0a0a0c;
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.rodape p {
+    color: #888888;
+    font-size: 0.9rem;
+    margin: 5px 0;
+}
+
+.rodape strong {
+    color: aliceblue;
+}
+
+@media screen and (max-width: 768px) {
+
+
+    .lista {
+        gap: 1.5rem;
+        font-size: 0.9rem;
+    }
+
+
+    .caixa-foto {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+        margin-top: 120px;
+        margin-bottom: 100px;
+    }
+
+    .foto {
+        width: 200px;
+        height: 200px;
+    }
+
+    .textos-perfil h1 {
+        font-size: 2rem;
+    }
+
+    .texto-sobre p,
+    .icones,
+    .redes-sociais {
+        width: 90%;
+        padding: 1.5rem;
+    }
+
+    .texto-sobre {
+        margin-bottom: 100px;
+    }
+
+    .caixa-projetos {
+        margin-top: 100px;
+        margin-bottom: 80px;
+        width: 90%;
+    }
+
+    .projetos {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .grupo-icones {
+        gap: 20px;
+    }
+
+    .caixa-redes {
+        gap: 30px;
+    }
+}
